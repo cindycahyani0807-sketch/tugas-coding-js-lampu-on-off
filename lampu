@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lampu ON/OFF</title>
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+    }
+
+    img {
+      width: 200px;
+      max-width: 80%;
+      margin-top: 40px;
+      cursor: pointer;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    /* Responsif */
+    @media (max-width: 600px) {
+      h1 { font-size: 22px; }
+      img { width: 150px; }
+      p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Lampu ON / OFF</h1>
+  <p>Klik gambar untuk menyalakan atau mematikan lampu</p>
+
+  <img id="lamp" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="lampu">
+
+  <script>
+    const lamp = document.getElementById("lamp");
+    let isOn = false;
+
+    lamp.addEventListener("click", function () {
+      if (isOn) {
+        lamp.src = "https://www.w3schools.com/js/pic_bulboff.gif";
+        isOn = false;
+      } else {
+        lamp.src = "https://www.w3schools.com/js/pic_bulbon.gif";
+        isOn = true;
+      }
+    });
+  </script>
+
+</body>
+</html>
